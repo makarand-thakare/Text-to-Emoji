@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "TextToEmoji"
 include(":app")
+include(":TextToEmojiConverter")
